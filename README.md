@@ -107,8 +107,7 @@ ending in `.keras`, and that `app.py`'s `MODEL_PATH` matches.
 
 | Name | Registration Number | GitHub Username | Contribution |
 |---|---|---|---|
-| | | | Dataset prep |
-| | | | preprocessing |
+| | | | Dataset prep & preprocessing |
 | | | | Model development & training |
 | | | | App development & deployment |
 
