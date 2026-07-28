@@ -26,7 +26,7 @@ from tensorflow.keras.applications.mobilenet_v2 import preprocess_input
 # --------------------------------------------------------------------------
 # Configuration
 # --------------------------------------------------------------------------
-MODEL_PATH = "artifacts/tomato_bacterial_spot_classifier.h5"
+MODEL_PATH = "artifacts/tomato_bacterial_spot_classifier.keras"
 CLASS_NAMES_PATH = "artifacts/class_names.json"
 IMG_SIZE = (224, 224)
 
@@ -87,7 +87,7 @@ model, class_names = load_model_and_classes()
 if model is None:
     st.error(
         f"Model file not found at `{MODEL_PATH}`. Make sure "
-        "`artifacts/tomato_bacterial_spot_classifier.h5` and "
+        "`artifacts/tomato_bacterial_spot_classifier.keras` and "
         "`artifacts/class_names.json` are included in the repository "
         "(see the training notebook)."
     )
